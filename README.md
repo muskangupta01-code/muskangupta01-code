@@ -26,10 +26,6 @@ I'm continuously learning and building practical projects to strengthen my analy
 3. [Financial Performance & Business Insights](https://github.com/muskangupta01-code/financial-performance-business-insights) – SQL and Power BI
 
 4. [Netflix Data Analytics](https://github.com/muskangupta01-code/netflix-data-analytics) – Python, SQL and Power BI
-1. E-commerce Sales Analysis – Python
-2. Superstore Sales Analysis – Excel
-3. Financial Performance & Business Insights – SQL and Power BI
-4. Netflix Data Analytics – Python, SQL and Power BI
 
 ### 🎯 Current Goals
 
