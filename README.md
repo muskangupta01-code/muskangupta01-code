@@ -19,6 +19,13 @@ I'm continuously learning and building practical projects to strengthen my analy
 
 ### 📊 My Projects
 
+1. [E-commerce Sales Analysis](https://github.com/muskangupta01-code/ecommerce-sales-analysis) – Python
+
+2. [Superstore Sales Analysis](https://github.com/muskangupta01-code/superstore-sales-analysis) – Excel
+
+3. [Financial Performance & Business Insights](https://github.com/muskangupta01-code/financial-performance-business-insights) – SQL and Power BI
+
+4. [Netflix Data Analytics](https://github.com/muskangupta01-code/netflix-data-analytics) – Python, SQL and Power BI
 1. E-commerce Sales Analysis – Python
 2. Superstore Sales Analysis – Excel
 3. Financial Performance & Business Insights – SQL and Power BI
